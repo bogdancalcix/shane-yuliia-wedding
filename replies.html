@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shane &amp; Yuliia · RSVP Replies</title>
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="theme-color" content="#2C4C5C" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;family=Cormorant+SC:wght@400;500&amp;family=Pinyon+Script&amp;display=block" />
+
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=2" />
+  <link rel="shortcut icon" href="favicon.ico?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2" />
+  <link rel="manifest" href="site.webmanifest?v=2" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="couture.css" />
+  <link rel="stylesheet" href="replies.css" />
+</head>
+<body class="replies-body paper-grain text-ink">
+  <main class="replies-main">
+    <!-- Password Gate -->
+    <section id="salon-gate" class="gate-section linen">
+      <div class="paper-grain shadow-card ornate-card-pad relative w-full max-w-lg py-14">
+        <svg class="pointer-events-none absolute inset-0 h-full w-full" data-ornate-frame="var(--gold-deep)" aria-hidden="true"></svg>
+
+        <div class="mb-10 text-center">
+          <p class="font-caps text-xs tracking-[0.25em] text-gold-deep uppercase">Shane &amp; Yuliia · 17 &amp; 18 September 2027</p>
+          <h1 class="mt-2 section-heading-couture text-burgundy">Replies</h1>
+          <svg viewBox="0 0 240 24" class="mx-auto h-5 w-52 text-gold-deep mt-4" aria-hidden="true">
+            <path d="M0 12 H92" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M148 12 H240" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M120 3 C 112 8, 112 16, 120 21 C 128 16, 128 8, 120 3 Z" fill="none" stroke="currentColor" stroke-width="0.9"></path>
+            <path d="M96 12 C 104 6, 110 6, 114 12 C 110 18, 104 18, 96 12 Z" fill="currentColor" opacity="0.5"></path>
+            <path d="M144 12 C 136 6, 130 6, 126 12 C 130 18, 136 18, 144 12 Z" fill="currentColor" opacity="0.5"></path>
+          </svg>
+        </div>
+
+        <form id="gate-form" class="space-y-8" novalidate>
+          <label class="block">
+            <span class="font-caps text-xs tracking-[0.25em] text-gold-deep uppercase">Password</span>
+            <input
+              id="salon-password"
+              type="password"
+              autocomplete="current-password"
+              class="w-full border-0 border-b border-gold-deep/50 bg-transparent px-0 py-2 font-serif text-lg text-ink focus:border-burgundy focus:outline-hidden"
+              required
+            />
+          </label>
+
+          <p id="gate-error" role="alert" class="text-center text-destructive" hidden></p>
+
+          <button
+            type="submit"
+            id="gate-submit"
+            class="w-full bg-burgundy py-4 font-caps text-sm tracking-[0.3em] text-cream uppercase transition-colors hover:bg-burgundy-deep disabled:opacity-60"
+          >Enter</button>
+
+          <p id="gate-preview-hint" class="text-center font-serif text-base italic text-muted-foreground" hidden>
+            Local preview mode — enter <strong>18092027</strong> to view replies.
+          </p>
+        </form>
+      </div>
+
+      <a href="index.html" class="gate-back-link">&larr; Back to invitation</a>
+    </section>
+
+    <!-- Authenticated Replies Ledger -->
+    <section id="salon-dashboard" class="ledger-section" hidden>
+      <div class="ledger-wrap">
+        <header class="ledger-head">
+          <h1 class="ledger-title">Replies</h1>
+
+          <div class="ledger-actions">
+            <button type="button" id="btn-refresh" class="ledger-btn ledger-btn--outline">Refresh</button>
+            <button type="button" id="btn-export" class="ledger-btn ledger-btn--solid">Download</button>
+          </div>
+        </header>
+
+        <!-- 4 Equal Interactive KPI Boxes -->
+        <div class="ledger-kpis" role="group" aria-label="Summary and filters">
+          <button type="button" class="kpi-box" data-filter="yes" aria-pressed="false">
+            <span id="kpi-yes" class="kpi-num">0</span>
+            <span class="kpi-label">Attending</span>
+          </button>
+          <button type="button" class="kpi-box" data-filter="no" aria-pressed="false">
+            <span id="kpi-no" class="kpi-num">0</span>
+            <span class="kpi-label">Declining</span>
+          </button>
+          <button type="button" class="kpi-box" data-filter="all" aria-pressed="true">
+            <span id="kpi-guests" class="kpi-num">0</span>
+            <span class="kpi-label">Total guests</span>
+          </button>
+          <button type="button" class="kpi-box" data-filter="transfer" aria-pressed="false">
+            <span id="kpi-transfer" class="kpi-num">0</span>
+            <span class="kpi-label">Transfers</span>
+          </button>
+        </div>
+
+        <div id="demo-banner" class="ledger-preview-note" hidden>
+          <strong>Local preview mode:</strong> Showing replies saved in this browser (plus sample entries). Connect Google Sheets using <code>rsvp-backend/SETUP.md</code> for live multi-device syncing behind a server-checked password.
+        </div>
+
+        <div class="ledger-subbar">
+          <div class="ledger-meta-links">
+            <a href="index.html" class="ledger-micro-link">&larr; Invitation</a>
+            <span class="ledger-dot" aria-hidden="true">&middot;</span>
+            <button type="button" id="btn-lock" class="ledger-micro-link">Lock</button>
+            <span id="filter-status-sep" class="ledger-dot" hidden aria-hidden="true">&middot;</span>
+            <button type="button" id="btn-clear-filter" class="ledger-micro-link ledger-micro-link--active" hidden>Show all</button>
+          </div>
+
+          <input
+            id="salon-search-input"
+            type="search"
+            class="ledger-search"
+            placeholder="Search guest, companions, airport, allergies…"
+            aria-label="Search guest, companions, airport, allergies"
+          />
+        </div>
+
+        <div id="replies-list" class="ledger-list" aria-live="polite"></div>
+
+        <footer class="ledger-footer">
+          <div class="mx-auto mb-7 flex items-center justify-center gap-5" aria-hidden="true">
+            <span class="h-px w-14 bg-linear-to-r from-transparent to-gold/60"></span>
+            <img src="assets/la-couronne-sage.svg" alt="" width="40" height="29" loading="lazy" class="h-9 w-auto opacity-90" />
+            <span class="h-px w-14 bg-linear-to-l from-transparent to-gold/60"></span>
+          </div>
+          <p class="font-caps text-[0.7rem] tracking-[0.3em] text-muted-foreground uppercase">
+            Shane &amp; Yuliia · Villa Cattani Stuart · 17–18.09.2027
+          </p>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <script src="replies.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Shane &amp; Yuliia · 17 &amp; 18 September 2027</title>
+  <meta name="theme-color" content="#2C4C5C" />
+  <meta name="description" content="Join Shane &amp; Yuliia for a two-day wedding celebration at Villa Cattani Stuart in Pesaro, Italy · 17 &amp; 18 September 2027." />
+
+  <!-- Open Graph / Social Sharing -->
+  <link rel="canonical" href="https://bogdancalcix.github.io/shane-yuliia-wedding/" />
+  <meta property="og:url" content="https://bogdancalcix.github.io/shane-yuliia-wedding/" />
+  <meta property="og:title" content="Shane &amp; Yuliia · 17 &amp; 18 September 2027" />
+  <meta property="og:description" content="Wedding Invitation · Villa Cattani Stuart, Pesaro, Italy · 17 &amp; 18 September 2027" />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="https://bogdancalcix.github.io/shane-yuliia-wedding/assets/images/og-share.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Shane &amp; Yuliia · 17 &amp; 18 September 2027" />
+  <meta name="twitter:description" content="Wedding Invitation · Villa Cattani Stuart, Pesaro, Italy · 17 &amp; 18 September 2027" />
+  <meta name="twitter:image" content="https://bogdancalcix.github.io/shane-yuliia-wedding/assets/images/og-share.jpg" />
+
+  <!-- Fonts: Cormorant Garamond · Cormorant SC · Pinyon Script -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&amp;family=Cormorant+SC:wght@400;500&amp;family=Pinyon+Script&amp;display=block" />
+
+  <!-- Favicons -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg?v=2" />
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32x32.png?v=2" />
+  <link rel="icon" type="image/png" sizes="16x16" href="favicon-16x16.png?v=2" />
+  <link rel="shortcut icon" href="favicon.ico?v=2" />
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=2" />
+  <link rel="manifest" href="site.webmanifest?v=2" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="couture.css" />
+</head>
+<body>
+  <div id="app-root" lang="en" class="min-h-screen bg-cream text-ink">
+    <!-- 01 · Hero (Full-Bleed 10s Seamless Golden-Hour Drone Film over Villa Cattani Stuart) -->
+    <header class="relative flex min-h-[100svh] items-center justify-center overflow-hidden px-6 py-24">
+      <video
+        id="hero-video"
+        class="absolute inset-0 h-full w-full object-cover"
+        src="assets/video/hero_villa.mp4"
+        poster="assets/images/hero_villa_poster.jpg"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="auto"
+        aria-hidden="true"
+      ></video>
+      <div class="absolute inset-0 scrim-warm-hero"></div>
+      <noscript><style>.hero-line{opacity:1!important;translate:none!important}</style></noscript>
+
+      <div id="hero-content" data-ready="false" class="group relative text-center text-cream hero-text-shadow">
+        <p class="hero-line hero-kicker-crisp font-caps text-xs tracking-[0.4em] uppercase sm:text-sm">We're getting married</p>
+        <h1 class="hero-line [transition-delay:250ms] mt-5 font-script text-[4rem] leading-[1.25] sm:text-8xl">
+          Shane<span class="block py-1 font-serif text-[0.7em] leading-[1.3] font-light italic">&amp;</span>Yuliia
+        </h1>
+        <p class="hero-line [transition-delay:650ms] mt-6 font-serif text-2xl tracking-[0.15em] sm:text-3xl">
+          17 <span class="font-light italic">&amp;</span> 18 September 2027
+        </p>
+        <p class="hero-line hero-kicker-crisp [transition-delay:850ms] mt-3 font-caps text-xs tracking-[0.25em] uppercase sm:text-sm">
+          Villa Cattani &middot; Pesaro, Italy
+        </p>
+      </div>
+
+      <a href="#villa" class="absolute bottom-8 left-1/2 -translate-x-1/2 font-caps text-[0.65rem] tracking-[0.35em] text-cream/85 uppercase">
+        <span id="hero-scroll" data-ready="false" class="hero-line block [transition-delay:1300ms]">Scroll</span>
+      </a>
+    </header>
+
+    <!-- 02 · Unified Haute-Couture Swipeable Villa Gallery (All 7 Photos · Pool First) -->
+    <section id="villa" class="villa-section bg-cream py-20 sm:py-28">
+      <div class="reveal" data-shown="false">
+        <div class="villa-carousel-stage" role="region" aria-roledescription="carousel" aria-label="Villa Cattani Stuart photo gallery">
+          <button type="button" id="villa-prev" class="villa-arrow villa-arrow--prev" aria-label="Previous photograph">&lsaquo;</button>
+
+          <div id="villa-track" class="villa-track" tabindex="0">
+            <button type="button" class="villa-slide is-active" data-slide-idx="0" aria-label="Photograph 1 of 7: The Panoramic Pool">
+              <span class="villa-slide-mat">
+                <span class="villa-slide-aperture">
+                  <img src="assets/images/gallery/01_pool.jpg" alt="The turquoise panoramic swimming pool and stone balustrade overlooking the hills at Villa Cattani Stuart" width="768" height="1376" decoding="async" class="villa-slide-img villa-slide-img--pool" />
+                </span>
+                <svg class="pointer-events-none absolute inset-0 h-full w-full" data-ornate-frame="var(--gold-light)" aria-hidden="true"></svg>
+              </span>
+            </button>
+
+            <button type="button" class="villa-slide" data-slide-idx="1" aria-label="Photograph 2 of 7: The Ivy Loggia">
+              <span class="villa-slide-mat">
+                <span class="villa-slide-aperture">
+                  <img src="assets/images/gallery/02_loggia.jpg" alt="Ivy-draped stone loggia arches and terracotta planters at Villa Cattani Stuart" loading="lazy" decoding="async" class="villa-slide-img" />
+                </span>
+                <svg class="pointer-events-none absolute inset-0 h-full w-full" data-ornate-frame="var(--gold-light)" aria-hidden="true"></svg>
+              </span>
+            </button>
+
+            <button type="button" class="villa-slide" data-slide-idx="2" aria-label="Photograph 3 of 7: The Courtyard">
+              <span class="villa-slide-mat">
+                <span class="villa-slide-aperture">
+                  <img src="assets/images/gallery/03_courtyard.jpg" alt="Sunlit 17th-century sandstone courtyard and stone wall fountain" loading="lazy" decoding="async" class="villa-slide-img" />
+                </span>
+                <svg class="pointer-events-none absolute inset-0 h-full w-full" data-ornate-frame="var(--gold-light)" aria-hidden="true"></svg>
+              </span>
+            </button>
+
+            <button type="button" class="villa-slide" data-slide-idx="3" aria-label="Photograph 4 of 7: The Floral Gallery">
+              <span class="villa-slide-mat">
+                <span class="villa-slide-aperture">
+                  <img src="assets/images/gallery/04_gallery_hall.jpg" alt="Sunlit Baroque hall with draped marble consoles and floral arrangements" loading="lazy" decoding="async" class="villa-slide-img" />
+                </span>
+                <svg class="pointer-events-none absolute inset-0 h-full w-full" data-ornate-frame="var(--gold-light)" aria-hidden="true"></svg>
+              </span>
+            </button>
+
+            <button type="button" class="villa-slide" data-slide-idx="4" aria-label="Photograph 5 of 7: Views to the Sea">
+              <span class="villa-slide-mat">
+                <span class="villa-slide-aperture">
+                  <img src="assets/images/gallery/05_adriatic_window.jpg" alt="Open antique villa window framing the green hills and Adriatic Sea on the horizon" loading="lazy" decoding="async" class="villa-slide-img" />
+                </span>
+                <svg class="pointer-events-none absolute inset-0 h-full w-full" data-ornate-frame="var(--gold-light)" aria-hidden="true"></svg>
+              </span>
+            </button>
+
+            <button type="button" class="villa-slide" data-slide-idx="5" aria-label="Photograph 6 of 7: The Frescoed Passage">
+              <span class="villa-slide-mat">
+                <span class="villa-slide-aperture">
+                  <img src="assets/images/gallery/06_fresco_corridor.jpg" alt="Historic Baroque frescoed vaulted ceiling corridor inside Villa Cattani Stuart" loading="lazy" decoding="async" class="villa-slide-img" />
+                </span>
+                <svg class="pointer-events-none absolute inset-0 h-full w-full" data-ornate-frame="var(--gold-light)" aria-hidden="true"></svg>
+              </span>
+            </button>
+
+            <button type="button" class="villa-slide" data-slide-idx="6" aria-label="Photograph 7 of 7: The Baroque Salon">
+              <span class="villa-slide-mat">
+                <span class="villa-slide-aperture">
+                  <img src="assets/images/gallery/07_baroque_salon.jpg" alt="Grand frescoed Baroque reception salon with antique fortepiano and gilded settee" loading="lazy" decoding="async" class="villa-slide-img" />
+                </span>
+                <svg class="pointer-events-none absolute inset-0 h-full w-full" data-ornate-frame="var(--gold-light)" aria-hidden="true"></svg>
+              </span>
+            </button>
+          </div>
+
+          <button type="button" id="villa-next" class="villa-arrow villa-arrow--next" aria-label="Next photograph">&rsaquo;</button>
+        </div>
+
+        <!-- Museum Plaque + Hairline Pagination Dashes + Single-Line Calligraphic Signature -->
+        <div class="villa-plaque">
+          <p class="villa-plaque-meta" aria-live="polite">
+            <span id="villa-plaque-num" class="villa-plaque-num">I / VII</span>
+            <span class="villa-plaque-sep" aria-hidden="true"></span>
+            <span id="villa-plaque-title" class="villa-plaque-title">The Panoramic Pool</span>
+          </p>
+
+          <div class="villa-dashes" role="tablist" aria-label="Choose gallery photograph">
+            <button type="button" class="villa-dash" data-dash-idx="0" aria-current="true" aria-label="Go to photograph 1"><span class="villa-dash-bar"></span></button>
+            <button type="button" class="villa-dash" data-dash-idx="1" aria-current="false" aria-label="Go to photograph 2"><span class="villa-dash-bar"></span></button>
+            <button type="button" class="villa-dash" data-dash-idx="2" aria-current="false" aria-label="Go to photograph 3"><span class="villa-dash-bar"></span></button>
+            <button type="button" class="villa-dash" data-dash-idx="3" aria-current="false" aria-label="Go to photograph 4"><span class="villa-dash-bar"></span></button>
+            <button type="button" class="villa-dash" data-dash-idx="4" aria-current="false" aria-label="Go to photograph 5"><span class="villa-dash-bar"></span></button>
+            <button type="button" class="villa-dash" data-dash-idx="5" aria-current="false" aria-label="Go to photograph 6"><span class="villa-dash-bar"></span></button>
+            <button type="button" class="villa-dash" data-dash-idx="6" aria-current="false" aria-label="Go to photograph 7"><span class="villa-dash-bar"></span></button>
+          </div>
+
+          <p class="mt-6 text-center font-script text-gold-deep villa-caption-single">A weekend in Pesaro</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 · Formal Invitation (#invite) -->
+    <section id="invite" class="paper-grain px-6 py-24 text-center sm:py-32">
+      <div class="reveal mx-auto max-w-xl" data-shown="false">
+        <svg viewBox="0 0 240 24" class="mx-auto h-5 w-52 text-gold-deep" aria-hidden="true">
+          <path d="M0 12 H92" stroke="currentColor" stroke-width="0.8"></path>
+          <path d="M148 12 H240" stroke="currentColor" stroke-width="0.8"></path>
+          <path d="M120 3 C 112 8, 112 16, 120 21 C 128 16, 128 8, 120 3 Z" fill="none" stroke="currentColor" stroke-width="0.9"></path>
+          <path d="M96 12 C 104 6, 110 6, 114 12 C 110 18, 104 18, 96 12 Z" fill="currentColor" opacity="0.5"></path>
+          <path d="M144 12 C 136 6, 130 6, 126 12 C 130 18, 136 18, 144 12 Z" fill="currentColor" opacity="0.5"></path>
+        </svg>
+
+        <div class="intro-verse mt-8 text-xl leading-relaxed text-ink sm:text-2xl">
+          <p>From near and far, each of you holds a cherished place in our story.</p>
+          <p>We cannot wait to gather the people we love most for a weekend in Italy.</p>
+        </div>
+
+        <p class="mt-10 font-caps text-xs tracking-[0.35em] text-gold-deep uppercase">The couple</p>
+        <p class="mt-2 font-script text-6xl leading-[1.3] text-burgundy sm:text-7xl">
+          Shane <span class="block py-1 font-serif text-[0.7em] leading-[1.3] font-light italic">&amp;</span> Yuliia
+        </p>
+        <p class="mx-auto mt-6 max-w-md text-xl leading-relaxed italic text-ink sm:text-2xl">
+          joyfully invite you to celebrate our wedding weekend overlooking the Adriatic Sea.
+        </p>
+
+        <div class="mt-12 space-y-1">
+          <p class="font-caps text-2xl tracking-[0.15em] text-ink">
+            17 <span class="font-serif font-light italic">&amp;</span> 18 September 2027
+          </p>
+          <p class="font-caps text-xl tracking-[0.15em] text-ink/80">Friday &amp; Saturday</p>
+          <p class="pt-4 font-caps text-3xl tracking-[0.12em] text-burgundy">Villa Cattani Stuart</p>
+          <p class="font-caps text-sm tracking-[0.15em] text-muted-foreground">Via Trebbiantico 67, 61122 Pesaro, Italy</p>
+        </div>
+
+        <p class="mt-10 font-script text-4xl text-gold-deep">We can't wait to celebrate with you!</p>
+      </div>
+    </section>
+
+    <!-- 04 · Couple Portrait Keepsake & Countdown -->
+    <section class="px-6 py-20 sm:py-28 bg-paper">
+      <div class="reveal couple-keepsake" data-shown="false">
+        <figure class="couple-plate-wrap">
+          <div class="couple-plate-frame">
+            <span class="couple-plate-aperture">
+              <img
+                src="assets/images/shane_yuliia.jpg"
+                alt="Shane and Yuliia smiling together on a sunlit canal bridge in Italy"
+                width="1080"
+                height="1350"
+                loading="lazy"
+                decoding="async"
+                class="couple-plate-img"
+              />
+            </span>
+            <svg class="pointer-events-none absolute inset-0 h-full w-full" data-ornate-frame="var(--gold-deep)" aria-hidden="true"></svg>
+          </div>
+          <figcaption class="couple-plate-caption">
+            Under Italian skies, where our favorite chapter begins.
+          </figcaption>
+        </figure>
+      </div>
+
+      <div class="couple-thread" aria-hidden="true"></div>
+
+      <div class="reveal mx-auto max-w-3xl" data-shown="false">
+        <div class="mb-10 text-center">
+          <h2 class="mt-2 section-heading-couture text-burgundy">Counting the days</h2>
+          <svg viewBox="0 0 240 24" class="mx-auto h-5 w-52 text-gold-deep mt-4" aria-hidden="true">
+            <path d="M0 12 H92" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M148 12 H240" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M120 3 C 112 8, 112 16, 120 21 C 128 16, 128 8, 120 3 Z" fill="none" stroke="currentColor" stroke-width="0.9"></path>
+            <path d="M96 12 C 104 6, 110 6, 114 12 C 110 18, 104 18, 96 12 Z" fill="currentColor" opacity="0.5"></path>
+            <path d="M144 12 C 136 6, 130 6, 126 12 C 130 18, 136 18, 144 12 Z" fill="currentColor" opacity="0.5"></path>
+          </svg>
+        </div>
+
+        <div class="mx-auto grid max-w-md grid-cols-4 gap-2 sm:gap-4">
+          <div class="relative flex flex-col items-center py-3">
+            <span id="cd-days" class="font-serif text-4xl font-light tabular-nums text-burgundy sm:text-5xl">–</span>
+            <span class="mt-1 font-caps text-[11px] tracking-[0.25em] text-gold-deep uppercase">days</span>
+            <span class="absolute top-1/2 right-[-4px] h-8 w-px -translate-y-1/2 bg-gold/50 sm:right-[-8px]"></span>
+          </div>
+          <div class="relative flex flex-col items-center py-3">
+            <span id="cd-hours" class="font-serif text-4xl font-light tabular-nums text-burgundy sm:text-5xl">–</span>
+            <span class="mt-1 font-caps text-[11px] tracking-[0.25em] text-gold-deep uppercase">hours</span>
+            <span class="absolute top-1/2 right-[-4px] h-8 w-px -translate-y-1/2 bg-gold/50 sm:right-[-8px]"></span>
+          </div>
+          <div class="relative flex flex-col items-center py-3">
+            <span id="cd-minutes" class="font-serif text-4xl font-light tabular-nums text-burgundy sm:text-5xl">–</span>
+            <span class="mt-1 font-caps text-[11px] tracking-[0.25em] text-gold-deep uppercase">minutes</span>
+            <span class="absolute top-1/2 right-[-4px] h-8 w-px -translate-y-1/2 bg-gold/50 sm:right-[-8px]"></span>
+          </div>
+          <div class="relative flex flex-col items-center py-3">
+            <span id="cd-seconds" class="font-serif text-4xl font-light tabular-nums text-burgundy sm:text-5xl">–</span>
+            <span class="mt-1 font-caps text-[11px] tracking-[0.25em] text-gold-deep uppercase">seconds</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 05 · Two-Day Celebration Schedule -->
+    <section class="px-6 py-20 sm:py-28 bg-cream">
+      <div class="reveal mx-auto max-w-3xl" data-shown="false">
+        <div class="mb-10 text-center">
+          <p class="font-caps text-sm tracking-[0.3em] text-gold-deep uppercase">17 &amp; 18 September 2027</p>
+          <h2 class="mt-2 section-heading-couture text-burgundy">The weekend</h2>
+          <svg viewBox="0 0 240 24" class="mx-auto h-5 w-52 text-gold-deep mt-4" aria-hidden="true">
+            <path d="M0 12 H92" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M148 12 H240" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M120 3 C 112 8, 112 16, 120 21 C 128 16, 128 8, 120 3 Z" fill="none" stroke="currentColor" stroke-width="0.9"></path>
+            <path d="M96 12 C 104 6, 110 6, 114 12 C 110 18, 104 18, 96 12 Z" fill="currentColor" opacity="0.5"></path>
+            <path d="M144 12 C 136 6, 130 6, 126 12 C 130 18, 136 18, 144 12 Z" fill="currentColor" opacity="0.5"></path>
+          </svg>
+        </div>
+
+        <ol class="relative mx-auto max-w-md">
+          <span class="weekend-line absolute top-2 bottom-2 w-px bg-gold/60" aria-hidden="true"></span>
+          <li class="weekend-row relative grid gap-x-3 pb-10">
+            <span class="pt-0.5 text-right font-serif text-lg leading-tight text-burgundy tabular-nums">
+              Sept 17<br /><span class="text-gold-deep">18:00</span>
+            </span>
+            <span class="flex justify-center pt-2"><span class="block rotate-45 border border-gold-deep h-2.5 w-2.5 bg-cream"></span></span>
+            <div class="min-w-0">
+              <p class="font-caps text-lg tracking-[0.08em] text-ink">Welcome Party</p>
+              <p class="mt-1 text-base leading-snug text-muted-foreground">
+                We open the celebration together with cocktails, Italian bites, and an unhurried evening at Villa Cattani Stuart.
+              </p>
+            </div>
+          </li>
+          <li class="weekend-row relative grid gap-x-3">
+            <span class="pt-0.5 text-right font-serif text-lg leading-tight text-burgundy tabular-nums">
+              Sept 18<br /><span class="text-gold-deep">16:30</span>
+            </span>
+            <span class="flex justify-center pt-2"><span class="block rotate-45 border border-gold-deep h-3 w-3 bg-gold"></span></span>
+            <div class="min-w-0">
+              <p class="font-caps text-lg tracking-[0.08em] text-ink">The Wedding Celebration</p>
+              <p class="mt-1 text-base leading-snug text-muted-foreground">
+                Ceremony, aperitivo, dinner, and dancing into the night in the Villa's historic gardens.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- 06 · Dress Code Atelier Palette Folio (Pure Cotton Canvas · Zero Photo Interference) -->
+    <section class="dress-band px-6 py-20 sm:py-28">
+      <div class="reveal mx-auto max-w-3xl" data-shown="false">
+        <div class="paper-grain shadow-card ornate-card-pad ornate-card-pad--dress relative text-center">
+          <svg class="pointer-events-none absolute inset-0 h-full w-full" data-ornate-frame="var(--gold-deep)" aria-hidden="true"></svg>
+
+          <svg viewBox="0 0 48 48" class="mx-auto h-10 w-10 text-gold-deep" aria-hidden="true">
+            <path d="M24 44 C 24 30, 24 22, 24 14 M24 26 C 16 24, 12 18, 12 10 C 20 12, 24 18, 24 26 M24 22 C 32 20, 36 14, 36 6 C 28 8, 24 14, 24 22" fill="none" stroke="currentColor" stroke-width="1.3"></path>
+          </svg>
+          <p class="mt-3 font-caps text-xs tracking-[0.35em] text-gold-deep uppercase">Celebration Palette</p>
+          <h2 class="mt-2 section-heading-couture text-burgundy">Dress code</h2>
+
+          <svg viewBox="0 0 240 24" class="mx-auto h-5 w-52 text-gold-deep mt-4" aria-hidden="true">
+            <path d="M0 12 H92" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M148 12 H240" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M120 3 C 112 8, 112 16, 120 21 C 128 16, 128 8, 120 3 Z" fill="none" stroke="currentColor" stroke-width="0.9"></path>
+            <path d="M96 12 C 104 6, 110 6, 114 12 C 110 18, 104 18, 96 12 Z" fill="currentColor" opacity="0.5"></path>
+            <path d="M144 12 C 136 6, 130 6, 126 12 C 130 18, 136 18, 144 12 Z" fill="currentColor" opacity="0.5"></path>
+          </svg>
+
+          <div class="intro-verse mt-6 text-xl leading-relaxed text-ink">
+            <p>We warmly invite you to dress in our celebration palette — shades of botanical green and Adriatic blue.</p>
+          </div>
+
+          <!-- 7 Curated Couture Arched Swatches (4 Botanical Greens + 3 Adriatic Blues · Zero Cream/Ivory) -->
+          <div class="atelier-swatches" role="list" aria-label="Wedding dress code color palette">
+            <div class="atelier-swatch-card" role="listitem">
+              <span class="atelier-swatch-arch" style="background-color:#4B735B;"></span>
+              <span class="atelier-swatch-name">Cypress</span>
+              <span class="atelier-swatch-note">Deep garden green</span>
+            </div>
+            <div class="atelier-swatch-card" role="listitem">
+              <span class="atelier-swatch-arch" style="background-color:#879A96;"></span>
+              <span class="atelier-swatch-name">Eucalyptus</span>
+              <span class="atelier-swatch-note">Dusty sage mist</span>
+            </div>
+            <div class="atelier-swatch-card" role="listitem">
+              <span class="atelier-swatch-arch" style="background-color:#AAB187;"></span>
+              <span class="atelier-swatch-name">Olive Sage</span>
+              <span class="atelier-swatch-note">Warm Italian olive</span>
+            </div>
+            <div class="atelier-swatch-card" role="listitem">
+              <span class="atelier-swatch-arch" style="background-color:#D7E1AD;"></span>
+              <span class="atelier-swatch-name">Meadow</span>
+              <span class="atelier-swatch-note">Soft celadon</span>
+            </div>
+            <div class="atelier-swatch-card" role="listitem">
+              <span class="atelier-swatch-arch" style="background-color:#45617C;"></span>
+              <span class="atelier-swatch-name">Twilight Blue</span>
+              <span class="atelier-swatch-note">Deep slate blue</span>
+            </div>
+            <div class="atelier-swatch-card" role="listitem">
+              <span class="atelier-swatch-arch" style="background-color:#7DA4B3;"></span>
+              <span class="atelier-swatch-name">Adriatic Blue</span>
+              <span class="atelier-swatch-note">Coastal blue</span>
+            </div>
+            <div class="atelier-swatch-card" role="listitem">
+              <span class="atelier-swatch-arch" style="background-color:#CFE3EE;"></span>
+              <span class="atelier-swatch-name">Powder Sky</span>
+              <span class="atelier-swatch-note">Pale airy blue</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 07 · The Villa & Accommodation -->
+    <section class="px-6 py-20 sm:py-28 bg-cream">
+      <div class="reveal mx-auto max-w-3xl" data-shown="false">
+        <div class="mb-10 text-center">
+          <h2 class="mt-2 section-heading-couture text-burgundy">The villa <span class="title-amp">&amp;</span> stay</h2>
+          <svg viewBox="0 0 240 24" class="mx-auto h-5 w-52 text-gold-deep mt-4" aria-hidden="true">
+            <path d="M0 12 H92" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M148 12 H240" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M120 3 C 112 8, 112 16, 120 21 C 128 16, 128 8, 120 3 Z" fill="none" stroke="currentColor" stroke-width="0.9"></path>
+            <path d="M96 12 C 104 6, 110 6, 114 12 C 110 18, 104 18, 96 12 Z" fill="currentColor" opacity="0.5"></path>
+            <path d="M144 12 C 136 6, 130 6, 126 12 C 130 18, 136 18, 144 12 Z" fill="currentColor" opacity="0.5"></path>
+          </svg>
+        </div>
+
+        <div class="paper-grain shadow-card relative mx-auto max-w-xl overflow-hidden">
+          <div class="map-aperture h-52 overflow-hidden border-b border-gold/40">
+            <iframe
+              title="Villa Cattani Stuart, Via Trebbiantico 67, Pesaro, Italy"
+              data-src="https://www.google.com/maps?q=Villa%20Cattani%20Stuart%2C%20Via%20Trebbiantico%2067%2C%20Pesaro%20PU%2C%20Italy&amp;z=13&amp;output=embed"
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              class="map-coastal-filter h-full w-full border-0"
+            ></iframe>
+          </div>
+          <div class="px-7 py-8 text-center sm:px-12">
+            <p class="font-caps text-xs tracking-[0.3em] text-gold-deep uppercase">Venue &amp; Guest Stay</p>
+            <p class="mt-2 font-serif text-2xl leading-snug text-burgundy">Villa Cattani Stuart</p>
+            <p class="mt-1 text-base text-muted-foreground">Via Trebbiantico 67, 61122 Pesaro (PU), Italy</p>
+            <p class="mx-auto mt-4 max-w-md text-lg leading-relaxed text-ink">
+              A 17th-century historic estate overlooking the Adriatic hills. All guests will be staying right at the villa so we can enjoy the entire weekend together under one roof.
+            </p>
+            <a
+              href="https://www.google.com/maps/search/?api=1&amp;query=Villa%20Cattani%20Stuart%2C%20Via%20Trebbiantico%2067%2C%20Pesaro%20PU%2C%20Italy"
+              target="_blank"
+              rel="noreferrer"
+              class="mt-6 inline-block border border-burgundy px-5 py-2.5 font-caps text-xs tracking-[0.25em] text-burgundy uppercase transition-colors hover:bg-burgundy hover:text-cream"
+            >Open in maps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 · Travel, Transfers & Wedding Planner -->
+    <section class="px-6 py-20 sm:py-28 bg-paper">
+      <div class="reveal mx-auto max-w-3xl" data-shown="false">
+        <div class="mb-10 text-center">
+          <h2 class="mt-2 section-heading-couture text-burgundy">Travel <span class="title-amp">&amp;</span> arrival</h2>
+          <svg viewBox="0 0 240 24" class="mx-auto h-5 w-52 text-gold-deep mt-4" aria-hidden="true">
+            <path d="M0 12 H92" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M148 12 H240" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M120 3 C 112 8, 112 16, 120 21 C 128 16, 128 8, 120 3 Z" fill="none" stroke="currentColor" stroke-width="0.9"></path>
+            <path d="M96 12 C 104 6, 110 6, 114 12 C 110 18, 104 18, 96 12 Z" fill="currentColor" opacity="0.5"></path>
+            <path d="M144 12 C 136 6, 130 6, 126 12 C 130 18, 136 18, 144 12 Z" fill="currentColor" opacity="0.5"></path>
+          </svg>
+        </div>
+
+        <div class="mx-auto max-w-xl">
+          <h3 class="text-center font-caps text-xl tracking-[0.15em] text-burgundy">Recommended Airports</h3>
+          <p class="mt-3 text-center text-lg leading-relaxed">
+            We recommend flying into any of these three convenient Italian airports:
+          </p>
+
+          <ol class="mt-10 space-y-0">
+            <li class="grid grid-cols-[3rem_minmax(0,1fr)] gap-4">
+              <div class="flex flex-col items-center">
+                <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-gold-deep font-serif text-lg text-burgundy">I</span>
+                <span class="w-px flex-1 border-l border-dashed border-gold-deep/70"></span>
+              </div>
+              <div class="min-w-0 pb-8">
+                <p class="pt-2.5 font-caps text-lg tracking-[0.08em]">Rimini Airport (RMI)</p>
+                <p class="mt-1 text-base leading-snug text-muted-foreground">
+                  Federico Fellini International Airport — the closest coastal arrival, approximately 35 minutes from Villa Cattani Stuart.
+                </p>
+              </div>
+            </li>
+            <li class="grid grid-cols-[3rem_minmax(0,1fr)] gap-4">
+              <div class="flex flex-col items-center">
+                <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-gold-deep font-serif text-lg text-burgundy">II</span>
+                <span class="w-px flex-1 border-l border-dashed border-gold-deep/70"></span>
+              </div>
+              <div class="min-w-0 pb-8">
+                <p class="pt-2.5 font-caps text-lg tracking-[0.08em]">Ancona Airport (AOI)</p>
+                <p class="mt-1 text-base leading-snug text-muted-foreground">
+                  Marche Airport — approximately 45 minutes along the Adriatic coast to the villa.
+                </p>
+              </div>
+            </li>
+            <li class="grid grid-cols-[3rem_minmax(0,1fr)] gap-4">
+              <div class="flex flex-col items-center">
+                <span class="flex h-12 w-12 shrink-0 items-center justify-center rounded-full border border-gold-deep font-serif text-lg text-burgundy">III</span>
+              </div>
+              <div class="min-w-0 pb-8">
+                <p class="pt-2.5 font-caps text-lg tracking-[0.08em]">Bologna Airport (BLQ)</p>
+                <p class="mt-1 text-base leading-snug text-muted-foreground">
+                  Guglielmo Marconi Airport — major international hub with wide global connections, approximately 1 hour 45 minutes from Pesaro.
+                </p>
+              </div>
+            </li>
+          </ol>
+
+          <!-- Private Airport Transfers Ornate Folio Card -->
+          <div class="paper-grain shadow-card ornate-card-pad ornate-card-pad--folio relative mt-8 text-center">
+            <svg class="pointer-events-none absolute inset-0 h-full w-full" data-ornate-frame="var(--gold-deep)" aria-hidden="true"></svg>
+            <p class="font-caps text-xs tracking-[0.3em] text-gold-deep uppercase">Private Airport Transfers</p>
+            <p class="mt-3 font-serif text-2xl text-burgundy">Travel with ease</p>
+            <p class="mx-auto mt-4 max-w-sm text-lg leading-relaxed">
+              Upon arrival at Bologna, Rimini, or Ancona airport, a private transfer will be waiting to welcome you and bring you directly to Villa Cattani Stuart.
+            </p>
+          </div>
+
+          <!-- Wedding Planner Contact (Ecaterina Events + Instagram Only) -->
+          <div class="mt-10 border-y border-gold/50 py-8 text-center">
+            <p class="font-caps text-xs tracking-[0.3em] text-gold-deep uppercase">Wedding Planner</p>
+            <p class="mt-2 font-serif text-2xl text-burgundy">Ecaterina Events</p>
+            <p class="mt-2">
+              <a
+                href="https://www.instagram.com/ecaterina.events/"
+                target="_blank"
+                rel="noreferrer"
+                class="tap-link font-caps text-xs tracking-[0.25em] text-burgundy uppercase underline decoration-gold underline-offset-4"
+              >@ecaterina.events</a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 · RSVP (#rsvp — Adriatic Twilight Velvet + Ornate Double-Olive Card) -->
+    <section id="rsvp" class="px-6 py-20 sm:py-28 linen">
+      <div class="reveal mx-auto max-w-3xl" data-shown="false">
+        <div class="paper-grain shadow-card ornate-card-pad relative mx-auto max-w-lg py-14">
+          <svg class="pointer-events-none absolute inset-0 h-full w-full" data-ornate-frame="var(--gold-deep)" aria-hidden="true"></svg>
+
+          <div class="mb-10 text-center">
+            <p class="font-caps text-sm tracking-[0.3em] text-gold-deep uppercase">We would love to know if you'll be with us.</p>
+            <h2 class="mt-2 section-heading-couture text-burgundy">Kindly reply</h2>
+            <svg viewBox="0 0 240 24" class="mx-auto h-5 w-52 text-gold-deep mt-4" aria-hidden="true">
+              <path d="M0 12 H92" stroke="currentColor" stroke-width="0.8"></path>
+              <path d="M148 12 H240" stroke="currentColor" stroke-width="0.8"></path>
+              <path d="M120 3 C 112 8, 112 16, 120 21 C 128 16, 128 8, 120 3 Z" fill="none" stroke="currentColor" stroke-width="0.9"></path>
+              <path d="M96 12 C 104 6, 110 6, 114 12 C 110 18, 104 18, 96 12 Z" fill="currentColor" opacity="0.5"></path>
+              <path d="M144 12 C 136 6, 130 6, 126 12 C 130 18, 136 18, 144 12 Z" fill="currentColor" opacity="0.5"></path>
+            </svg>
+          </div>
+
+          <form id="rsvp-form" class="space-y-8" novalidate>
+            <input type="checkbox" name="botcheck" style="position:absolute;left:-9999px;opacity:0;pointer-events:none;" tabindex="-1" autocomplete="off" />
+
+            <!-- Full Name -->
+            <label class="block">
+              <span class="font-caps text-xs tracking-[0.25em] text-gold-deep uppercase">Full name</span>
+              <input
+                id="rsvp-name"
+                class="w-full border-0 border-b border-gold-deep/50 bg-transparent px-0 py-2 font-serif text-lg text-ink placeholder:text-muted-foreground/60 focus:border-burgundy focus:outline-hidden"
+                maxlength="120"
+                autocomplete="name"
+                value=""
+              />
+            </label>
+
+            <!-- Two-Day Attendance Selection -->
+            <div>
+              <span class="font-caps text-xs tracking-[0.25em] text-gold-deep uppercase" id="attend-l">Will you join us?</span>
+              <div role="radiogroup" aria-labelledby="attend-l" class="radio-grid-3 mt-3">
+                <button type="button" role="radio" aria-checked="false" data-attend="both" class="min-h-12 border px-3 py-2 font-serif text-base transition-colors border-gold-deep/50 text-ink hover:border-burgundy">
+                  Both days
+                </button>
+                <button type="button" role="radio" aria-checked="false" data-attend="wedding" class="min-h-12 border px-3 py-2 font-serif text-base transition-colors border-gold-deep/50 text-ink hover:border-burgundy">
+                  Sept 18 only
+                </button>
+                <button type="button" role="radio" aria-checked="false" data-attend="no" class="min-h-12 border px-3 py-2 font-serif text-base transition-colors border-gold-deep/50 text-ink hover:border-burgundy">
+                  Unable to attend
+                </button>
+              </div>
+            </div>
+
+            <!-- Conditional Attending Fields -->
+            <div id="attending-fields" class="rsvp-drawer" aria-hidden="true">
+              <div class="rsvp-drawer-inner space-y-8">
+                <!-- Guest Count Stepper -->
+                <div>
+                  <span class="font-caps text-xs tracking-[0.25em] text-gold-deep uppercase">How many guests (including you)?</span>
+                  <div class="mt-3 flex items-center justify-center gap-6">
+                    <button type="button" id="count-dec" aria-label="−" class="h-11 w-11 rounded-full border border-gold-deep/60 text-2xl text-burgundy">−</button>
+                    <span id="count-val" class="w-10 text-center font-serif text-4xl text-burgundy tabular-nums">1</span>
+                    <button type="button" id="count-inc" aria-label="+" class="h-11 w-11 rounded-full border border-gold-deep/60 text-2xl text-burgundy">+</button>
+                  </div>
+                </div>
+
+                <!-- Companion Names (Revealed when count > 1) -->
+                <div id="companions-field" class="rsvp-drawer" aria-hidden="true">
+                  <div class="rsvp-drawer-inner">
+                    <label class="block">
+                      <span class="font-caps text-xs tracking-[0.25em] text-gold-deep uppercase">Names of your companions</span>
+                      <input
+                        id="rsvp-companions"
+                        class="w-full border-0 border-b border-gold-deep/50 bg-transparent px-0 py-2 font-serif text-lg text-ink placeholder:text-muted-foreground/60 focus:border-burgundy focus:outline-hidden"
+                        maxlength="600"
+                        value=""
+                      />
+                    </label>
+                  </div>
+                </div>
+
+                <!-- Allergies & Dietary Requirements -->
+                <label class="block">
+                  <span class="font-caps text-xs tracking-[0.25em] text-gold-deep uppercase">Allergies or dietary requirements</span>
+                  <input
+                    id="rsvp-dietary"
+                    class="w-full border-0 border-b border-gold-deep/50 bg-transparent px-0 py-2 font-serif text-lg text-ink placeholder:text-muted-foreground/60 focus:border-burgundy focus:outline-hidden"
+                    maxlength="600"
+                    value=""
+                  />
+                </label>
+
+                <!-- Airport Transfer Radio -->
+                <div>
+                  <span class="font-caps text-xs tracking-[0.25em] text-gold-deep uppercase" id="transfer-l">Do you need airport transfer?</span>
+                  <div role="radiogroup" aria-labelledby="transfer-l" class="mt-3 flex gap-3">
+                    <button type="button" role="radio" aria-checked="true" data-transfer="yes" class="min-h-12 flex-1 border px-3 py-2 font-serif text-lg transition-colors border-burgundy bg-burgundy text-cream">
+                      Yes, please
+                    </button>
+                    <button type="button" role="radio" aria-checked="false" data-transfer="no" class="min-h-12 flex-1 border px-3 py-2 font-serif text-lg transition-colors border-gold-deep/50 text-ink hover:border-burgundy">
+                      No, thank you
+                    </button>
+                  </div>
+                </div>
+
+                <!-- Arrival Airport (Revealed when transfer = Yes) -->
+                <div id="airport-field" class="rsvp-drawer is-open" aria-hidden="false">
+                  <div class="rsvp-drawer-inner">
+                    <div>
+                      <span class="font-caps text-xs tracking-[0.25em] text-gold-deep uppercase" id="airport-l">Arrival airport</span>
+                      <div role="radiogroup" aria-labelledby="airport-l" class="radio-grid-3 mt-3">
+                        <button type="button" role="radio" aria-checked="false" data-airport="Bologna (BLQ)" class="min-h-12 border px-3 py-2 font-serif text-base transition-colors border-gold-deep/50 text-ink hover:border-burgundy">
+                          Bologna
+                        </button>
+                        <button type="button" role="radio" aria-checked="false" data-airport="Rimini (RMI)" class="min-h-12 border px-3 py-2 font-serif text-base transition-colors border-gold-deep/50 text-ink hover:border-burgundy">
+                          Rimini
+                        </button>
+                        <button type="button" role="radio" aria-checked="false" data-airport="Ancona (AOI)" class="min-h-12 border px-3 py-2 font-serif text-base transition-colors border-gold-deep/50 text-ink hover:border-burgundy">
+                          Ancona
+                        </button>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Optional Note -->
+            <label class="block">
+              <span class="font-caps text-xs tracking-[0.25em] text-gold-deep uppercase">A note for Shane &amp; Yuliia (optional)</span>
+              <textarea
+                id="rsvp-message"
+                class="w-full border-0 border-b border-gold-deep/50 bg-transparent px-0 py-2 font-serif text-lg text-ink placeholder:text-muted-foreground/60 focus:border-burgundy focus:outline-hidden min-h-24 resize-none"
+                maxlength="1500"
+              ></textarea>
+            </label>
+
+            <p id="rsvp-error" role="alert" class="text-center text-destructive" hidden></p>
+
+            <button
+              type="submit"
+              id="rsvp-submit"
+              class="w-full bg-burgundy py-4 font-caps text-sm tracking-[0.3em] text-cream uppercase transition-colors hover:bg-burgundy-deep disabled:opacity-60"
+            >Send reply</button>
+          </form>
+
+          <!-- RSVP Success State -->
+          <div id="rsvp-success" class="py-10 text-center" hidden>
+            <p id="rsvp-thanks" class="font-script text-6xl text-burgundy">Thank you!</p>
+            <p id="rsvp-thanks-body" class="mt-4 text-xl text-ink">We can't wait to celebrate together in Italy.</p>
+            <button
+              type="button"
+              id="rsvp-again"
+              class="tap-link mt-6 font-caps text-xs tracking-[0.25em] text-gold-deep uppercase underline underline-offset-4"
+            >Send another reply</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 · Save the Date -->
+    <section class="px-6 py-20 sm:py-28 bg-paper text-center">
+      <div class="reveal mx-auto max-w-3xl" data-shown="false">
+        <div class="mb-10 text-center">
+          <h2 class="mt-2 section-heading-couture text-burgundy">Save the date</h2>
+          <svg viewBox="0 0 240 24" class="mx-auto h-5 w-52 text-gold-deep mt-4" aria-hidden="true">
+            <path d="M0 12 H92" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M148 12 H240" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M120 3 C 112 8, 112 16, 120 21 C 128 16, 128 8, 120 3 Z" fill="none" stroke="currentColor" stroke-width="0.9"></path>
+            <path d="M96 12 C 104 6, 110 6, 114 12 C 110 18, 104 18, 96 12 Z" fill="currentColor" opacity="0.5"></path>
+            <path d="M144 12 C 136 6, 130 6, 126 12 C 130 18, 136 18, 144 12 Z" fill="currentColor" opacity="0.5"></path>
+          </svg>
+        </div>
+
+        <p class="text-lg">Add both days of the celebration to your calendar.</p>
+        <div class="mx-auto mt-8 grid max-w-sm gap-3">
+          <button
+            type="button"
+            id="btn-ics"
+            class="block w-full border border-burgundy px-4 py-3.5 text-center font-caps text-xs tracking-[0.25em] text-burgundy uppercase transition-colors hover:bg-burgundy hover:text-cream"
+          >Apple / Outlook</button>
+          <a
+            class="block w-full border border-burgundy px-4 py-3.5 text-center font-caps text-xs tracking-[0.25em] text-burgundy uppercase transition-colors hover:bg-burgundy hover:text-cream"
+            target="_blank"
+            rel="noreferrer"
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Welcome+Party+%C2%B7+Shane+%26+Yuliia&amp;dates=20270917T160000Z%2F20270917T210000Z&amp;location=Villa+Cattani+Stuart%2C+Via+Trebbiantico+67%2C+61122+Pesaro+PU%2C+Italy&amp;details=Shane+%26+Yuliia+Wedding+Weekend"
+          >Google · Welcome Party</a>
+          <a
+            class="block w-full border border-burgundy px-4 py-3.5 text-center font-caps text-xs tracking-[0.25em] text-burgundy uppercase transition-colors hover:bg-burgundy hover:text-cream"
+            target="_blank"
+            rel="noreferrer"
+            href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Shane+%26+Yuliia%27s+Wedding+%C2%B7+Villa+Cattani+Stuart&amp;dates=20270918T143000Z%2F20270918T220000Z&amp;location=Villa+Cattani+Stuart%2C+Via+Trebbiantico+67%2C+61122+Pesaro+PU%2C+Italy&amp;details=Shane+%26+Yuliia+Wedding+Celebration"
+          >Google · Wedding Day</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 · Closing Banner (Golden-Hour Villa Cattani Stuart Reprise) -->
+    <section class="relative flex min-h-[80svh] items-center justify-center overflow-hidden px-6 py-24">
+      <img src="assets/images/closing_villa.jpg" alt="" loading="lazy" decoding="async" class="closing-twilight-img absolute inset-0 h-full w-full object-cover" />
+      <div class="absolute inset-0 scrim-warm-closing"></div>
+      <div id="closing-reveal" data-ready="false" class="relative text-center text-cream hero-text-shadow">
+        <div class="hero-line text-gold-light">
+          <svg viewBox="0 0 240 24" class="mx-auto h-5 w-52 text-gold-light" aria-hidden="true">
+            <path d="M0 12 H92" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M148 12 H240" stroke="currentColor" stroke-width="0.8"></path>
+            <path d="M120 3 C 112 8, 112 16, 120 21 C 128 16, 128 8, 120 3 Z" fill="none" stroke="currentColor" stroke-width="0.9"></path>
+            <path d="M96 12 C 104 6, 110 6, 114 12 C 110 18, 104 18, 96 12 Z" fill="currentColor" opacity="0.5"></path>
+            <path d="M144 12 C 136 6, 130 6, 126 12 C 130 18, 136 18, 144 12 Z" fill="currentColor" opacity="0.5"></path>
+          </svg>
+        </div>
+        <p class="hero-line [transition-delay:250ms] mt-6 font-serif text-2xl font-light italic sm:text-3xl">With love,</p>
+        <p class="hero-line [transition-delay:500ms] mt-3 font-script text-6xl leading-[1.25] sm:text-8xl">
+          Shane<span class="block py-1 font-serif text-[0.7em] leading-[1.3] font-light italic">&amp;</span>Yuliia
+        </p>
+        <p class="hero-line [transition-delay:850ms] mt-6 font-serif text-xl tracking-[0.15em] sm:text-2xl">
+          17 <span class="font-light italic">&amp;</span> 18 September 2027
+        </p>
+      </div>
+    </section>
+
+    <!-- 12 · Footer (Razor-Sharp Olive-Sage Vector La Couronne SVG) -->
+    <footer class="bg-paper px-6 py-10 text-center">
+      <div class="mx-auto mb-7 flex items-center justify-center gap-5" aria-hidden="true">
+        <span class="h-px w-14 bg-linear-to-r from-transparent to-gold/60"></span>
+        <img src="assets/la-couronne-sage.svg" alt="" width="44" height="32" loading="lazy" class="h-10 w-auto opacity-90" />
+        <span class="h-px w-14 bg-linear-to-l from-transparent to-gold/60"></span>
+      </div>
+      <p class="font-caps text-[0.7rem] tracking-[0.3em] text-muted-foreground uppercase">
+        Created by <a href="https://mywedding.art/" target="_blank" rel="noreferrer" class="text-gold-deep">mywedding.art</a>
+      </p>
+    </footer>
+  </div>
+
+  <!-- Minimal Full-Screen Editorial Gallery Lightbox -->
+  <div id="villa-lightbox" class="villa-lightbox" role="dialog" aria-modal="true" aria-label="Villa Cattani Stuart photograph viewer" hidden>
+    <button type="button" id="lb-close" class="lb-close" aria-label="Close photograph">&times;</button>
+    <button type="button" id="lb-prev" class="lb-nav lb-prev" aria-label="Previous photograph">&lsaquo;</button>
+    <figure class="lb-figure">
+      <img id="lb-img" class="lb-img" src="" alt="" />
+      <figcaption class="lb-meta">
+        <span id="lb-counter" class="lb-counter"></span>
+        <span id="lb-caption"></span>
+      </figcaption>
+    </figure>
+    <button type="button" id="lb-next" class="lb-nav lb-next" aria-label="Next photograph">&rsaquo;</button>
+  </div>
+
+  <script src="main.js" defer></script>
+</body>
+</html>

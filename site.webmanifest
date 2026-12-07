@@ -1,0 +1,21 @@
+{
+  "name": "Shane & Yuliia · 17 & 18 September 2027",
+  "short_name": "Shane & Yuliia",
+  "description": "Wedding Invitation · Villa Cattani Stuart, Pesaro, Italy · 17 & 18 September 2027",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FCFDF7",
+  "theme_color": "#2C4C5C",
+  "icons": [
+    {
+      "src": "favicon-32x32.png?v=2",
+      "sizes": "32x32",
+      "type": "image/png"
+    },
+    {
+      "src": "apple-touch-icon.png?v=2",
+      "sizes": "180x180",
+      "type": "image/png"
+    }
+  ]
+}
