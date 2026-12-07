@@ -589,25 +589,6 @@
   text-wrap: balance;
 }
 
-.couple-thread {
-  width: 1px;
-  height: 2.75rem;
-  margin: 2.35rem auto 2.35rem;
-  background: linear-gradient(
-    180deg,
-    rgba(156, 166, 122, 0.06) 0%,
-    rgba(109, 120, 80, 0.58) 50%,
-    rgba(156, 166, 122, 0.06) 100%
-  );
-}
-
-@media (min-width: 640px) {
-  .couple-thread {
-    height: 3.25rem;
-    margin: 2.75rem auto 2.75rem;
-  }
-}
-
 /* Haute-Couture Dress Code Atelier Folio (Pure Paper Canvas, Zero Competing Photo) */
 .dress-band {
   background-color: var(--paper);
